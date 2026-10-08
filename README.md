@@ -1,4 +1,7 @@
 # E-Commerce Customer Churn Analysis & Prediction
+<p align="center">
+  <img src="assets/project-logo.jpg" alt="Project Logo" width="180">
+</p>
 
 ## Project Overview
 
