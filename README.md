@@ -15,11 +15,11 @@ Additionally, the project plans to explore machine learning techniques to predic
 
 **Main Research Question:**
 
-How can we predict the probability of a customer leaving an e-commerce platform before they actually churn?
+What factors and behavioral patterns are associated with customer churn in e-commerce, and how can we predict the likelihood of customer churn?
 
 **Project Description:**
 
-We aim to develop a predictive model that identifies customers at risk of churn based on their historical behavior, helping sales teams provide personalized promotional offers at the right time.
+We aim to analyze customer data to identify factors associated with churn and train a machine learning model to predict customers at risk of leaving, helping marketing teams and decision-makers take proactive measures to improve customer retention.
 
 ## Project Objectives
 
