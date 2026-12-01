@@ -1,0 +1,198 @@
+{
+  "numeric_inputs": [
+    "Tenure",
+    "CityTier",
+    "WarehouseToHome",
+    "HourSpendOnApp",
+    "NumberOfDeviceRegistered",
+    "SatisfactionScore",
+    "NumberOfAddress",
+    "Complain",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "DaySinceLastOrder",
+    "CashbackAmount"
+  ],
+  "categorical_inputs": [
+    "PreferredLoginDevice",
+    "PreferredPaymentMode",
+    "Gender",
+    "PreferedOrderCat",
+    "MaritalStatus"
+  ],
+  "required_inputs": [
+    "Tenure",
+    "PreferredLoginDevice",
+    "CityTier",
+    "WarehouseToHome",
+    "PreferredPaymentMode",
+    "Gender",
+    "NumberOfDeviceRegistered",
+    "PreferedOrderCat",
+    "SatisfactionScore",
+    "MaritalStatus",
+    "NumberOfAddress",
+    "Complain",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "CashbackAmount"
+  ],
+  "missing_flag_cols": [
+    "Tenure",
+    "WarehouseToHome",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount"
+  ],
+  "medians": {
+    "Tenure": 9.0,
+    "CityTier": 1.0,
+    "WarehouseToHome": 14.0,
+    "HourSpendOnApp": 3.0,
+    "NumberOfDeviceRegistered": 4.0,
+    "SatisfactionScore": 3.0,
+    "NumberOfAddress": 3.0,
+    "Complain": 0.0,
+    "OrderAmountHikeFromlastYear": 15.0,
+    "CouponUsed": 1.0,
+    "OrderCount": 2.0,
+    "DaySinceLastOrder": 3.0,
+    "CashbackAmount": 163.76
+  },
+  "ranges": {
+    "Tenure": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 61.0
+    },
+    "CityTier": {
+      "type": "integer",
+      "min": 1.0,
+      "max": 3.0
+    },
+    "WarehouseToHome": {
+      "type": "integer",
+      "min": 5.0,
+      "max": 127.0
+    },
+    "HourSpendOnApp": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 5.0
+    },
+    "NumberOfDeviceRegistered": {
+      "type": "integer",
+      "min": 1.0,
+      "max": 6.0
+    },
+    "SatisfactionScore": {
+      "type": "integer",
+      "min": 1.0,
+      "max": 5.0
+    },
+    "NumberOfAddress": {
+      "type": "integer",
+      "min": 1.0,
+      "max": 22.0
+    },
+    "Complain": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 1.0
+    },
+    "OrderAmountHikeFromlastYear": {
+      "type": "integer",
+      "min": 11.0,
+      "max": 26.0
+    },
+    "CouponUsed": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 16.0
+    },
+    "OrderCount": {
+      "type": "integer",
+      "min": 1.0,
+      "max": 16.0
+    },
+    "DaySinceLastOrder": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 46.0
+    },
+    "CashbackAmount": {
+      "type": "number",
+      "min": 0.0,
+      "max": 324.99
+    }
+  },
+  "categories": {
+    "PreferredLoginDevice": [
+      "Computer",
+      "Mobile Phone"
+    ],
+    "PreferredPaymentMode": [
+      "Cash on Delivery",
+      "Credit Card",
+      "Debit Card",
+      "E wallet",
+      "UPI"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "PreferedOrderCat": [
+      "Fashion",
+      "Grocery",
+      "Laptop & Accessory",
+      "Mobile Phone",
+      "Others"
+    ],
+    "MaritalStatus": [
+      "Divorced",
+      "Married",
+      "Single"
+    ]
+  },
+  "feature_order": [
+    "Tenure",
+    "CityTier",
+    "WarehouseToHome",
+    "HourSpendOnApp",
+    "NumberOfDeviceRegistered",
+    "SatisfactionScore",
+    "NumberOfAddress",
+    "Complain",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "DaySinceLastOrder",
+    "CashbackAmount",
+    "PreferredLoginDevice_Computer",
+    "PreferredPaymentMode_Cash on Delivery",
+    "PreferredPaymentMode_Credit Card",
+    "PreferredPaymentMode_Debit Card",
+    "PreferredPaymentMode_E wallet",
+    "PreferredPaymentMode_UPI",
+    "Gender_Female",
+    "PreferedOrderCat_Fashion",
+    "PreferedOrderCat_Grocery",
+    "PreferedOrderCat_Laptop & Accessory",
+    "PreferedOrderCat_Mobile Phone",
+    "PreferedOrderCat_Others",
+    "MaritalStatus_Divorced",
+    "MaritalStatus_Married",
+    "MaritalStatus_Single",
+    "IsNewCustomer",
+    "NewCustomerComplained",
+    "NewCustomerOrders",
+    "Tenure_Missing",
+    "WarehouseToHome_Missing",
+    "OrderAmountHikeFromlastYear_Missing",
+    "CouponUsed_Missing",
+    "OrderCount_Missing"
+  ]
+}
