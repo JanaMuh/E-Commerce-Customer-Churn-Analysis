@@ -1,6 +1,16 @@
 import streamlit as st
+import joblib
+from pathlib import Path
+from preprocessing.preprocessing import predict_churn
 
 st.set_page_config(page_title="Customer Churn Prediction", layout="wide")
+
+BASE_DIR = Path(__file__).resolve().parent
+
+@st.cache_resource
+def load_model():
+    return joblib.load(BASE_DIR / "models" / "final_model.joblib")
+
 
 CSS = "<" + "style>" + """
 html, body, [class*="css"] { font-size: 18px; }
@@ -28,7 +38,7 @@ st.markdown(CSS, unsafe_allow_html=True)
 
 logo_col, title_col = st.columns([1, 9], vertical_alignment="center")
 with logo_col:
-    st.image("assets/project-logo.jpg", width=140)
+    st.image(str(BASE_DIR / "assets/project-logo.jpg"), width=140)
 with title_col:
     st.markdown(
         '<div class="hero"><h1>E-Commerce Customer Churn Prediction</h1></div>',
@@ -132,8 +142,21 @@ with side_col:
     st.subheader("Prediction Result")
     with st.container(border=True):
         if predict_button:
-            # Task 4:
-            st.info("Customer details received. The prediction will appear here once the model is connected.")
+            # Task 4: Model integration and prediction
+            try:
+                model = load_model()
+                result = predict_churn(customer_data, model)
+                probability = float(result["churn_probability"])
+                if result["churn"] == 1:
+                    st.warning("Prediction: Churn")
+                else:
+                    st.success("Prediction: Not Churn")
+                st.metric("Churn Probability", f"{probability:.2%}")
+                st.progress(probability)
+            except ValueError as e:
+                st.error(f"Validation or prediction error: {e}")
+            except Exception:
+                st.error("Unable to complete prediction. Check the model and project files.")
         else:
             st.write("Fill in the customer information and press **Predict Churn**.")
 
@@ -142,8 +165,8 @@ with side_col:
     with st.container(border=True):
         chart1, chart2 = st.tabs(["Tenure", "Complaints"])
         with chart1:
-            st.image("figures/tenure_vs_churn.png", width="stretch")
+            st.image(str(BASE_DIR / "figures/tenure_vs_churn.png"), width="stretch")
             st.caption("Churned customers have much shorter tenure.")
         with chart2:
-            st.image("figures/complaints_vs_churn.png", width="stretch")
+            st.image(str(BASE_DIR / "figures/complaints_vs_churn.png"), width="stretch")
             st.caption("Customers who complained churn almost 3x more.")
