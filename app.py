@@ -26,7 +26,6 @@ input, [data-baseweb="select"] div, [data-baseweb="select"] span, [data-testid="
 """ + "</" + "style>"
 st.markdown(CSS, unsafe_allow_html=True)
 
-# 1. Logo and title
 logo_col, title_col = st.columns([1, 9], vertical_alignment="center")
 with logo_col:
     st.image("assets/project-logo.jpg", width=140)
@@ -38,7 +37,6 @@ with title_col:
 
 st.write("")
 
-# 2. Key statistics
 stats = [
     ("5,630", "Total Customers", "#6366F1"),
     ("948", "Churned Customers", "#FF4B4B"),
@@ -54,9 +52,8 @@ for col, (value, label, color) in zip(st.columns(4), stats):
 
 st.write("")
 st.write("")
-# ---------------------------------------------------------------------------
-# 3. Customer information (left)  +  result & insights (right)
-# ---------------------------------------------------------------------------
+
+
 form_col, side_col = st.columns(2, gap="large")
 
 with form_col:
@@ -110,7 +107,6 @@ with form_col:
 
         predict_button = st.form_submit_button("Predict Churn", type="primary", width="stretch")
 
-# All 18 inputs, named exactly as in input_spec.csv (ready for Task 4)
 customer_data = {
     "Tenure": tenure,
     "CityTier": city_tier,
@@ -133,20 +129,15 @@ customer_data = {
 }
 
 with side_col:
-    # -----------------------------------------------------------------------
-    # 4. Prediction result area
-    # -----------------------------------------------------------------------
     st.subheader("Prediction Result")
     with st.container(border=True):
         if predict_button:
-            # Task 4: connect preprocessing.py + models/final_model.joblib here
+            # Task 4:
             st.info("Customer details received. The prediction will appear here once the model is connected.")
         else:
             st.write("Fill in the customer information and press **Predict Churn**.")
 
-    # -----------------------------------------------------------------------
-    # 5. Analysis charts
-    # -----------------------------------------------------------------------
+
     st.subheader("Analysis Insights")
     with st.container(border=True):
         chart1, chart2 = st.tabs(["Tenure", "Complaints"])
