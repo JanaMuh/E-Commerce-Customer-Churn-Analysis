@@ -1,19 +1,19 @@
 Input,Type,Required,Valid range,If blank
-Tenure,integer,True,0 to 61,median = 9 (+ missing flag = 1)
-CityTier,integer,True,1 to 3,median = 1
-WarehouseToHome,integer,True,5 to 127,median = 14 (+ missing flag = 1)
+Tenure,integer,True,0 to 61,Validation error
+CityTier,integer,True,1 to 3,Validation error
+WarehouseToHome,integer,True,5 to 127,Validation error
 HourSpendOnApp,integer,False,0 to 5,median = 3
-NumberOfDeviceRegistered,integer,True,1 to 6,median = 4
-SatisfactionScore,integer,True,1 to 5,median = 3
-NumberOfAddress,integer,True,1 to 22,median = 3
-Complain,integer,True,0 to 1,median = 0
-OrderAmountHikeFromlastYear,integer,True,11 to 26,median = 15 (+ missing flag = 1)
-CouponUsed,integer,True,0 to 16,median = 1 (+ missing flag = 1)
-OrderCount,integer,True,1 to 16,median = 2 (+ missing flag = 1)
+NumberOfDeviceRegistered,integer,True,1 to 6,Validation error
+SatisfactionScore,integer,True,1 to 5,Validation error
+NumberOfAddress,integer,True,1 to 22,Validation error
+Complain,integer,True,0 to 1,Validation error
+OrderAmountHikeFromlastYear,integer,True,11 to 26,Validation error
+CouponUsed,integer,True,0 to 16,Validation error
+OrderCount,integer,True,1 to 16,Validation error
 DaySinceLastOrder,integer,False,0 to 46,median = 3
-CashbackAmount,number,True,0 to 324.99,median = 163.76
-PreferredLoginDevice,category,True,"Computer, Mobile Phone",all dummies = 0
-PreferredPaymentMode,category,True,"Cash on Delivery, Credit Card, Debit Card, E wallet, UPI",all dummies = 0
-Gender,category,True,"Female, Male",all dummies = 0
-PreferedOrderCat,category,True,"Fashion, Grocery, Laptop & Accessory, Mobile Phone, Others",all dummies = 0
-MaritalStatus,category,True,"Divorced, Married, Single",all dummies = 0
+CashbackAmount,number,True,0 to 324.99,Validation error
+PreferredLoginDevice,category,True,"Computer, Mobile Phone",Validation error
+PreferredPaymentMode,category,True,"Cash on Delivery, Credit Card, Debit Card, E wallet, UPI",Validation error
+Gender,category,True,"Female, Male",Validation error
+PreferedOrderCat,category,True,"Fashion, Grocery, Laptop & Accessory, Mobile Phone, Others",Validation error
+MaritalStatus,category,True,"Divorced, Married, Single",Validation error
