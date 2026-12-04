@@ -29,12 +29,17 @@
 
 ## Team Members
 
-| | |
-|---|---|
-| **Jana Almuhayzi — Team Leader** | Hoor Alonaiq |
-| Mouath Alshayiqi | Abdulkareem Aldosari |
-| Abdulaziz Alshuwaier | Alathoub Alosaimi |
-| Aisha Ahmad | Mazen Alkhunaizan |
+<div align="center">
+
+**Jana Almuhayzi — Team Leader**
+
+Hoor Alonaiq · Mouath Alshayiqi · Abdulkareem Aldosari
+
+Abdulaziz Alshuwaier · Alathoub Alosaimi
+
+Aisha Ahmad · Mazen Alkhunaizan
+
+</div>
 
 ---
 
