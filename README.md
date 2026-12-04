@@ -253,13 +253,11 @@ The project demonstrates how customer behavior analysis and machine learning can
 
 <div align="center">
 
-### From Data to Insights. From Insights to Action.
+### Turning Customer Insights into Smarter Decisions.
 
 Developed as part of the **Data Science Track at Tuwaiq Club, King Saud University**.
 
 First Semester · 2026–2027
-
-Special thanks to our mentors for their guidance and support.
 
 Dataset credit: [Ankit Verma — Kaggle](https://www.kaggle.com/datasets/ankitverma2010/ecommerce-customer-churn-analysis-and-prediction)
 
